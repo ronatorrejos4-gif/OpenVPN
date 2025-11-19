@@ -1,0 +1,28 @@
+apply plugin: 'com.android.application'
+
+android {
+    compileSdkVersion 21
+ 
+
+    defaultConfig {
+        applicationId "net.openvpn.openvpn"
+        minSdkVersion 14
+        targetSdkVersion 21
+        versionCode 56
+        versionName "1.1.14"
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+
+dependencies {
+	
+	
+    compile fileTree(dir: 'libs', include: ['*.jar'])
+}
+
+//Rebuild by DaymonDevs
